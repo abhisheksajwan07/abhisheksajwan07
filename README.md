@@ -11,15 +11,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 20 November 2026 - To: 27 November 2026
+From: 21 November 2026 - To: 28 November 2026
 
-Total Time: 20 hrs 31 mins
+Total Time: 22 hrs 28 mins
 
-JavaScript                 11 hrs 50 mins        █████████████░░░░░░░░░░░░   51.60 %
-Other                      2 hrs 25 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.54 %
-Docker                     2 hrs 18 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.08 %
-YAML                       1 hr 59 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   08.71 %
-JSON                       1 hr 17 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.66 %
+JavaScript                 12 hrs 25 mins        ████████████░░░░░░░░░░░░░   47.98 %
+Other                      3 hrs 26 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.26 %
+Docker                     2 hrs 25 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.35 %
+TypeScript                 2 hrs 19 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   08.97 %
+YAML                       2 hrs 18 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   08.90 %
 ```
 
 <!--END_SECTION:waka-->
