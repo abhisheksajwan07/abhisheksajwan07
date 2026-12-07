@@ -11,15 +11,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 28 November 2026 - To: 05 December 2026
+From: 29 November 2026 - To: 06 December 2026
 
-Total Time: 26 hrs 21 mins
+Total Time: 25 hrs 2 mins
 
-TypeScript                 19 hrs 6 mins         ███████████████▓░░░░░░░░░   62.01 %
-JavaScript                 5 hrs 33 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.01 %
-Other                      4 hrs 27 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.48 %
-Markdown                   34 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.88 %
-Nginx configuration file   28 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.56 %
+TypeScript                 18 hrs 8 mins         ██████████████▓░░░░░░░░░░   59.30 %
+Other                      5 hrs 33 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.15 %
+JavaScript                 4 hrs 59 mins         ████░░░░░░░░░░░░░░░░░░░░░   16.31 %
+Markdown                   44 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.43 %
+Nginx configuration file   28 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.57 %
 ```
 
 <!--END_SECTION:waka-->
