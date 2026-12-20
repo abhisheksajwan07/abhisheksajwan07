@@ -40,3 +40,5 @@ YAML         12 mins               ▒░░░░░░░░░░░░░░
 ```
 
 <!--END_SECTION:waka-->
+
+![WakaTime Graph](https://wakatime.com/share/@0b83ee09-0eed-420d-ad4f-36848c13d6b1/92d9a161-f4b0-4d4b-9e34-285f7a420934.svg)
