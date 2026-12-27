@@ -28,15 +28,15 @@ Backend-focused full-stack developer from India. Currently building Watchtower a
 <!--START_SECTION:waka-->
 
 ```txt
-From: 18 December 2026 - To: 25 December 2026
+From: 19 December 2026 - To: 26 December 2026
 
-Total Time: 11 hrs 47 mins
+Total Time: 12 hrs 12 mins
 
-TypeScript                 4 hrs 55 mins         ████████▓░░░░░░░░░░░░░░░░   34.99 %
-Other                      2 hrs 17 mins         ████░░░░░░░░░░░░░░░░░░░░░   16.32 %
-YAML                       2 hrs 9 mins          ███▓░░░░░░░░░░░░░░░░░░░░░   15.31 %
-Markdown                   1 hr 44 mins          ███░░░░░░░░░░░░░░░░░░░░░░   12.32 %
-JavaScript                 1 hr 19 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.44 %
+TypeScript                 5 hrs 48 mins         ██████████▒░░░░░░░░░░░░░░   41.66 %
+YAML                       1 hr 57 mins          ███▓░░░░░░░░░░░░░░░░░░░░░   14.03 %
+Other                      1 hr 44 mins          ███░░░░░░░░░░░░░░░░░░░░░░   12.45 %
+JavaScript                 1 hr 21 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.73 %
+Markdown                   1 hr 20 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.58 %
 ```
 
 <!--END_SECTION:waka-->
