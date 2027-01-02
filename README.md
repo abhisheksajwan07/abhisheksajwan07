@@ -11,7 +11,7 @@ Backend-focused full-stack developer from India. Currently building Watchtower a
 - **[DevTinder](https://github.com/abhisheksajwan07/DevTinder)** — Developer matching app with JWT rotation, OAuth, Redis-backed Socket.IO chat, `pgvector` search via BullMQ, and Azure CI/CD.
 
 **Experience**
-- Backend Intern at **ROS** (Sep 2025 – Feb 2026) — REST APIs, Twilio SMS auth with rate limiting.
+- Full-Stack Intern at **ROS** (Sep 2025 – Feb 2026) — REST APIs, Twilio SMS auth with rate limiting.
 
 **Writing**
 - [Fixing Four Bugs in My Node.js Live Alerts (SSE + Redis)](https://medium.com/@abhisheksajwandev07/fixing-four-bugs-in-my-node-js-live-alerts-sse-redis-d97dd46a33a2)
