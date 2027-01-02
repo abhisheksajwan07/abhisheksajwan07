@@ -6,12 +6,12 @@ Backend-focused full-stack developer from India. Currently building Watchtower a
 
 ---
 
-**Projects**
-- **[Watchtower](https://github.com/abhisheksajwan07/ApiMonitoring)** *(in progress)* — 4-process API uptime and request monitoring backend (Express 5, PostgreSQL, RabbitMQ, Redis, Docker, SSE replay, CLI, Express SDK, stdio MCP server).
-- **[DevTinder](https://github.com/abhisheksajwan07/DevTinder)** — Developer matching app with JWT rotation, OAuth, Redis-backed Socket.IO chat, `pgvector` search via BullMQ, and Azure CI/CD.
+### Projects
+- **[Watchtower](https://github.com/abhisheksajwan07/WatchTower)** ([Docs](https://abhisheksajwan07.github.io/WatchTower/)) — Multi-tenant API monitoring backend (Express 5, TypeScript, PostgreSQL, RabbitMQ, Redis, Docker). Ships a zero-dep Express SDK, `wt` CLI, SSE replay, and a 5-tool stdio MCP server. Consumer batching: ~870 -> ~4,270 events/sec in local k6.
+- **[DevTinder](https://github.com/abhisheksajwan07/DevTinder)** — Developer matching app with JWT rotation, OAuth, Redis-backed Socket.IO chat, `pgvector` search via BullMQ, and GitHub Actions CI/CD (originally on Azure VPS, now on Render).
 
-**Experience**
-- Full-Stack Intern at **ROS** (Sep 2025 – Feb 2026) — REST APIs, Twilio SMS auth with rate limiting.
+### Experience
+- **Full-Stack Developer Intern at [Republic of Sabjiwala (ROS)](https://www.republicofsabjiwala.com/)** (Sep 2025 – Feb 2026) — Backend microservices for orders, cart, inventory, and products; Twilio SMS auth with rate limiting.
 
 **Writing**
 - [Fixing Four Bugs in My Node.js Live Alerts (SSE + Redis)](https://medium.com/@abhisheksajwandev07/fixing-four-bugs-in-my-node-js-live-alerts-sse-redis-d97dd46a33a2)
